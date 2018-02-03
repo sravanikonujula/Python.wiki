@@ -10,11 +10,12 @@
 #### o	To find common students and distinct students from two lists.
 
 ## Features
-#### It validates password weather it followed all the rules given and repeatedly runs if we gone some mistakes like if password is with 5 characters asks to retry password till it satisfies the condition.
-#### It is to find middle word in a sentence first it calculates the length of the sentence is odd prints middle word as the result if it is even prints the two middle words.
-#### And coming to longest word in a sentence it calculates the length of each word in a sentence and results the word with highest length.
-#### For the given set of numbers the triplets must be zero.
-####	From the both lists the common students resulted using intersection keyword and not common with union and difference keyword.
+### o	It validates password weather it followed all the rules given and repeatedly runs if we gone some mistakes like if password is with 5 characters asks to retry password till it satisfies the condition.
+### o	It is to find middle word in a sentence first it calculates the length of the sentence is odd prints middle word as the result if it is even prints the two middle words.
+### o	And coming to longest word in a sentence it calculates the length of each word in a sentence and results the word with highest length.
+### o	For the given set of numbers the triplets must be zero.
+### o	From the both lists the common students resulted using intersection keyword and not common with union and difference keyword.
+
 
 ## Configuration:
 		
