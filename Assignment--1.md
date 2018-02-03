@@ -110,10 +110,8 @@ while True:
 
 
 Code snippet 2:
+'
 Finding middle word in a sentence by using (k%2==0) and (k%2==1) and longest word is finding length of the word using “def find_longest_word” and reversing sentence is with reverseWordSentence.
-
-"
-
 # Function to middle words
 x = input("What is your input ")
 
@@ -160,7 +158,8 @@ def reverseWordSentence(x):
 # Calling the reverseWordSentence
 # Function to get the newSentence
 print(reverseWordSentence(x))
-"
+
+'
 
 
 ## code snippet3:
