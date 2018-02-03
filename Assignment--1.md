@@ -33,11 +33,11 @@
 #### Use loops to write a python program for the above scenario.
 ### Input
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q1.PNG]]
 
 ### Output
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q1-output.PNG]]
 
 
 ### Question-2
@@ -47,11 +47,12 @@
 #### c) Reverse all the words in sentence
 ### Input
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-a.PNG]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-b.PNG]]
 
 ### Output
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-output.PNG]]
 
 ## Question-3
 ### Given a list of n number, write a Python program to find triplets 
@@ -59,11 +60,11 @@ in the list which gives the sum of zero.
 
 ### Input
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q3.PNG]]
 
 ### Output
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q3-output.PNG]]
 
 ## Question-4
 ### Consider the following scenario. You have a list of students who are attending class “Python” and another list of students who are attending class “Web Application”.
@@ -71,9 +72,9 @@ Find the list of students who are attending both the classes. Also find the list
 
 ### Input
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q4.PNG]]
 
 ### Output
 
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q4-output.PNG]]
 
