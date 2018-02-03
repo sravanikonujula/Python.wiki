@@ -10,18 +10,18 @@
 #### o	To find common students and distinct students from two lists.
 
 ## Features
-### o	It validates password weather it followed all the rules given and repeatedly runs if we gone some mistakes like if password is with 5 characters asks to retry password till it satisfies the condition.
-### o	It is to find middle word in a sentence first it calculates the length of the sentence is odd prints middle word as the result if it is even prints the two middle words.
-### o	And coming to longest word in a sentence it calculates the length of each word in a sentence and results the word with highest length.
-### o	For the given set of numbers the triplets must be zero.
-### o	From the both lists the common students resulted using intersection keyword and not common with union and difference keyword.
+#### o	It validates password weather it followed all the rules given and repeatedly runs if we gone some mistakes like if password is with 5 characters asks to retry password till it satisfies the condition.
+#### o	It is to find middle word in a sentence first it calculates the length of the sentence is odd prints middle word as the result if it is even prints the two middle words.
+#### o	And coming to longest word in a sentence it calculates the length of each word in a sentence and results the word with highest length.
+#### o	For the given set of numbers the triplets must be zero.
+#### o	From the both lists the common students resulted using intersection keyword and not common with union and difference keyword.
 
 
 ## Configuration:
 		
 ### Pycharm
 ### Python: 2.7.13
-
+## Output Screens
 
 ### Question-1
 
@@ -30,19 +30,50 @@
 #### b) Should have at least one number
 #### c) Should have at least one special character in [$@!*]
 #### d) Should have at least one lowercase and atleast one uppercase character
-Use loops to write a python program for the above scenario.
+#### Use loops to write a python program for the above scenario.
+### Input
 
-## Question-2
+[[]]
+
+### Output
+
+[[]]
+
+
+### Question-2
 ### Write a Python function that accepts a sentence of words from user and display the following:
-a) Middle word
-b) Longest word in the sentence
-c) Reverse all the words in sentence
+#### a) Middle word
+#### b) Longest word in the sentence
+#### c) Reverse all the words in sentence
+### Input
+
+[[]]
+
+### Output
+
+[[]]
 
 ## Question-3
 ### Given a list of n number, write a Python program to find triplets 
 in the list which gives the sum of zero.
 
+### Input
+
+[[]]
+
+### Output
+
+[[]]
+
 ## Question-4
 ### Consider the following scenario. You have a list of students who are attending class “Python” and another list of students who are attending class “Web Application”.
 Find the list of students who are attending both the classes. Also find the list of students who are not common in both the classes. Print it.
+
+### Input
+
+[[]]
+
+### Output
+
+[[]]
 
