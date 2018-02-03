@@ -88,8 +88,12 @@ In creating password we used char.isdigit(), char.isupper(), char.islower() and 
 Code snippet 2:
 
 Finding middle word in a sentence by using (k%2==0) and (k%2==1) and longest word is finding length of the word using “def find_longest_word” and reversing sentence is with reverseWordSentence.
-[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-a.PNG]]
+### Input
+
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Question2-a.PNG]]
 [[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-b.PNG]]
+
+
 
 ## code snippet3:
 
