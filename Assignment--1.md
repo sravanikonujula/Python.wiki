@@ -2,27 +2,27 @@
 # Student id- 16230172
 
 ## Lab Assignment-1
-### Objective:
-The purpose of this assignment is 
-To create a user password and its validation.
-o	To find middle words, longest word and reversing the sentence.
-o	Triplets of a set of numbers and respective sum must be equal to zero.
-o	To find common students and distinct students from two lists.
+## Objective:
+### The purpose of this assignment is 
+### To create a user password and its validation.
+#### o	To find middle words, longest word and reversing the sentence.
+#### o	Triplets of a set of numbers and respective sum must be equal to zero.
+#### o	To find common students and distinct students from two lists.
 
-Features
+## Features
 #### It validates password weather it followed all the rules given and repeatedly runs if we gone some mistakes like if password is with 5 characters asks to retry password till it satisfies the condition.
 #### It is to find middle word in a sentence first it calculates the length of the sentence is odd prints middle word as the result if it is even prints the two middle words.
 #### And coming to longest word in a sentence it calculates the length of each word in a sentence and results the word with highest length.
 #### For the given set of numbers the triplets must be zero.
-o	From the both lists the common students resulted using intersection keyword and not common with union and difference keyword.
+####	From the both lists the common students resulted using intersection keyword and not common with union and difference keyword.
 
-### Configuration:
+## Configuration:
 		
-##### Pycharm
-##### Python: 2.7.13
+### Pycharm
+### Python: 2.7.13
 
 
-## Question-1
+### Question-1
 
 ### 1) For any web application login, the user password need to be validated against database rules. For My UMKC web application following are the criteria for valid password:
 #### a) The password length should be in range 6-16 characters
