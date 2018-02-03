@@ -1,3 +1,6 @@
+#Name: Sravani Konujula
+#Student id- 16230172
+
 # Lab Assignment-1
 
 ## Question-1
