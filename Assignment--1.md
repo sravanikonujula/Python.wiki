@@ -47,7 +47,7 @@
 #### c) Reverse all the words in sentence
 ### Input
 
-[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-a.PNG]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Question2-a.PNG]]
 [[https://github.com/sravanikonujula/Python/blob/master/LAB-1/Documentation/Q2-b.PNG]]
 
 ### Output
