@@ -5,6 +5,10 @@
 ## Objective:
 ### The purpose of this assignment is 
 
+## Configuration:
+### Pycharm
+### Python: 2.7.13
+
 ## 1.Consider a shop UMKC with dictionary of all book items with their prices. Write a program to find the books from the dictionary in the range given by user. 
 ### Source code:
 ### Output Screen:
