@@ -16,10 +16,10 @@
 [[https://github.com/sravanikonujula/Python/blob/master/LAB-2/Documentation/Bookshop%20output.PNG]]
 
 ### 2.With any given number n,  In any mobile , there is contact list. Create a list of contacts and then prompt the user to do the following: 
-#### a)Display contact by name 
-#### b)Display contact by number 
-####c)Edit contact by name 
-####d)Exit
+#### 1)Display contact by name 
+#### 2)Display contact by number 
+#### 3)Edit contact by name 
+#### 4)Exit
 ### Source code:
 [[https://github.com/sravanikonujula/Python/blob/master/LAB-2/Documentation/Contact%20list.PNG]]
 ### Output Screen:
