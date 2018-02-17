@@ -40,7 +40,7 @@
 ### Source code:
 [[https://github.com/sravanikonujula/Python/blob/master/LAB-2/Documentation/Vector.PNG]]
 ### Output Screen:
-[[https://github.com/sravanikonujula/Python/blob/master/LAB-2/Documentation/Vector.PNG]]
+[[https://github.com/sravanikonujula/Python/blob/master/LAB-2/Documentation/Vector%20output.PNG]]
 
 ## Deployment:
 
