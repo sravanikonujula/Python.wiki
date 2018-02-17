@@ -26,7 +26,7 @@
 [[https://github.com/sravanikonujula/Python/blob/master/LAB-2/Documentation/Contact%20list%20output.PNG]]
 
 ### 3.Write a python program to create any one of the following management systems. 
-###You can also pick one of your own.
+
 #### a.Library Management System (should have classes for Person, Student, Librarian, Book etc.) 
 
 ### Source code:
