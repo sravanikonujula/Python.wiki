@@ -10,11 +10,11 @@
 #### o	Finding the results of K nearest neighbors with K values.
 
 ## Features:
-#### o	Graph has been displayed for the considered dataset using LDA implementation
+#### o	Graph has been displayed for the considered dataset using LDA implementation with accuracy score
 #### o	Using SVM implementation with the scikit-learn and applying SVC with linear kernel and RBF kernel
 #### o	By using Lemmatization and bigram frequency on words to display top 5 words
 And concatenate the sentences with high frequency words
-#### o	To display the results of k nearest neighbor algorithm for k=1 and k=50 values.
+#### o	To display the results of k nearest neighbor algorithm for k=1 and k=50 values with different accuracy score
 
 
 ## Configuration:
