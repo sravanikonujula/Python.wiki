@@ -9,7 +9,7 @@
 #### o	Applying Lemmatization and bigram on text 
 #### o	Finding the results of K nearest neighbors with K values.
 
-###Features:
+## Features:
 #### o	Graph has been displayed for the considered dataset using LDA implementation
 #### o	Using SVM implementation with the scikit-learn and applying SVC with linear kernel and RBF kernel
 #### o	By using Lemmatization and bigram frequency on words to display top 5 words
