@@ -45,6 +45,7 @@ And concatenate the sentences with high frequency words
 #### Output
 [[]]
 ### Report
+#### Obtained accuracies for both linear and RBF(non linear) kernels is 0.977777777 and 0.45277777778 respectively. It is mostly based on the features if linear is having high then it is preferred comparative to RBF and vice versa. In my view Linear is having high so considered linear is best.
 ### Code Snippet for Task2
 
 ### Task3
