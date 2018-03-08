@@ -23,31 +23,37 @@ And concatenate the sentences with high frequency words
 
 ## Output Screens
 ### Task1
-# ### Input
-# ### Output
+### LDA
+####Input
+[[]]
+#### Output
+[[]]
+#### Output
+### LR
+
 ### Code Snippet for Task1
 ### Task2
-# ### Input
-# ### Output
+#### Input
+#### Output
 ### Code Snippet for Task2
 
 ### Task3
-# ### Input
+#### Input
 [[]]
-# ### Output
+#### Output
 [[]]
-# ### Input
+#### Input
 [[]]
-# ### Output
+#### Output
 [[]]
-# ### Input
+#### Input
 [[]]
-# ### Output
+#### Output
 [[]]
 ### Code Snippet for Task3
 ### Task4
-# ### Input
+#### Input
 [[]]
-# ### Output
+#### Output
 [[]]
 ### Code Snippet for Task4
