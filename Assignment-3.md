@@ -23,11 +23,13 @@ And concatenate the sentences with high frequency words
 
 ## Output Screens
 ### Task1
+### Linear Discriminant Analysis and its Accuracy score with plotting it in graph.
 ### LDA
 #### Input
 [[]]
 #### Output
 ### LR
+### Logistic reggression and its Accuracy score
 #### Input
 [[]]
 #### Output
@@ -46,7 +48,9 @@ And concatenate the sentences with high frequency words
 ### Code Snippet for Task2
 
 ### Task3
+### Using Natural Language toolkit worked out on the tasks lemmatization, bigram, frequency for the bigram words and top five bigram words from them and also extracting sentences in which top five words are and concatenating them.
 #### Input
+[[]]
 [[]]
 #### Output
 [[]]
@@ -61,6 +65,7 @@ And concatenate the sentences with high frequency words
 ### Code Snippet for Task3
 
 ### Task4
+### KNN with accuracy score and variation between K values for 1 and 50.
 #### Input
 [[]]
 #### Output for K=1
