@@ -26,14 +26,16 @@ And concatenate the sentences with high frequency words
 ### Linear Discriminant Analysis and its Accuracy score with plotting it in graph.
 ### LDA
 #### Input
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/LDA.PNG]]
 #### Output
-### LR
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/LDA-out.PNG]]
+#### Scattered plot for LDA.
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/LDA-plot.PNG]]
 ### Logistic reggression and its Accuracy score
 #### Input
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/LR.PNG]]
 #### Output
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/LR-out.PNG]]
 ### Code Snippet for Task1
 ### Report
 ##### LDA in which more than 2 classes are taken where accuracy value is more compared to LR in which only 2 classes is taken.
@@ -41,9 +43,9 @@ And concatenate the sentences with high frequency words
 
 ### Task2
 #### Input
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/SVM.PNG]]
 #### Output
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/SVM-output.PNG]]
 ### Report
 #### Obtained accuracies for both linear and RBF(non linear) kernels is 0.977777777 and 0.45277777778 respectively. It is mostly based on the features if linear is having high then it is preferred comparative to RBF and vice versa. In my view Linear is having high so considered linear is best.
 ### Code Snippet for Task2
@@ -68,18 +70,15 @@ And concatenate the sentences with high frequency words
 ### Task4
 ### KNN with accuracy score and variation between K values for 1 and 50.
 #### Input
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/KNNcode.PNG]]
 #### Output for K=1
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/k%3D1%20output.PNG]]
 #### Output for K=50
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/k%3D50%20output.PNG]]
 ### Code Snippet for Task4
 ### Report
 #### o	When we taken n_neighbors=1 the accuracy score value is more comparing to n_neighbors=50
-
 #### o	From the result my observation is accuracy score score are inversely proportional as shown in above output screens
-
-
 
 ### Deployment:
 Code is written in python and we used pycharm to run this and printed result in the python console.
