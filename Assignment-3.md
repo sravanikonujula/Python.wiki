@@ -20,3 +20,34 @@ And concatenate the sentences with high frequency words
 ## Configuration:
 ### Pycharm
 ### Python: 2.7.13
+
+## Output Screens
+### Task1
+# ### Input
+# ### Output
+### Code Snippet for Task1
+### Task2
+# ### Input
+# ### Output
+### Code Snippet for Task2
+
+### Task3
+# ### Input
+[[]]
+# ### Output
+[[]]
+# ### Input
+[[]]
+# ### Output
+[[]]
+# ### Input
+[[]]
+# ### Output
+[[]]
+### Code Snippet for Task3
+### Task4
+# ### Input
+[[]]
+# ### Output
+[[]]
+### Code Snippet for Task4
