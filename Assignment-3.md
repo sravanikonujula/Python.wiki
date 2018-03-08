@@ -139,7 +139,7 @@ print("Required accuracy rbf kernel for SVC " + R)
 #### Lemmatization Input
 [[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/Lemm.PNG]]
 #### Output
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/Lemm_out.PNG]]
 #### Bigram Input
 [[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/BG.PNG]]
 #### Output
