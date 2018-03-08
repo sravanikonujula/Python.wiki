@@ -34,6 +34,7 @@ And concatenate the sentences with high frequency words
 [[]]
 ### Code Snippet for Task1
 ### Report
+##### LDA in which more than 2 classes are taken where accuracy value is more compared to LR in which only 2 classes is taken.
 
 
 ### Task2
@@ -68,6 +69,10 @@ And concatenate the sentences with high frequency words
 [[]]
 ### Code Snippet for Task4
 ### Report
+#### o	When we taken n_neighbors=1 the accuracy score value is more comparing to n_neighbors=50
+
+#### o	From the result my observation is accuracy score score are inversely proportional as shown in above output screens
+
 
 
 ### Deployment:
