@@ -132,18 +132,26 @@ print("Required accuracy rbf kernel for SVC " + R)
 ## Task3
 ### Using Natural Language toolkit worked out on the tasks lemmatization, bigram, frequency for the bigram words and top five bigram words from them and also extracting sentences in which top five words are and concatenating them.
 #### Input
-[[]]
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/nltk1.PNG]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/nltk2.PNG]]
+#### Output
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/nltk-output.PNG]]
+#### Lemmatization Input
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/Lemm.PNG]]
 #### Output
 [[]]
-#### Input
-[[]]
+#### Bigram Input
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/BG.PNG]]
 #### Output
-[[]]
-#### Input
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/BG-Out.PNG]]
+#### top 5 Input
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/Freq_word.PNG]]
 #### Output
-[[]]
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/freq%20word%20out.PNG]]
+#### Extracting sentence Input
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/sentence-conc.PNG]]
+#### Output
+[[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/sentence-conc%20output.PNG]]
 ### Code Snippet for Task3
 import nltk
 nltk.download()
