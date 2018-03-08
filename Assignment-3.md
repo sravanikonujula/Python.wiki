@@ -22,7 +22,7 @@ And concatenate the sentences with high frequency words
 ### Python: 2.7.13
 
 ## Output Screens
-### Task1
+## Task1
 ### Linear Discriminant Analysis and its Accuracy score with plotting it in graph.
 ### LDA
 #### Input
@@ -41,7 +41,7 @@ And concatenate the sentences with high frequency words
 ##### LDA in which more than 2 classes are taken where accuracy value is more compared to LR in which only 2 classes is taken.
 
 
-### Task2
+## Task2
 #### Input
 [[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/SVM.PNG]]
 #### Output
@@ -50,7 +50,7 @@ And concatenate the sentences with high frequency words
 #### Obtained accuracies for both linear and RBF(non linear) kernels is 0.977777777 and 0.45277777778 respectively. It is mostly based on the features if linear is having high then it is preferred comparative to RBF and vice versa. In my view Linear is having high so considered linear is best.
 ### Code Snippet for Task2
 
-### Task3
+## Task3
 ### Using Natural Language toolkit worked out on the tasks lemmatization, bigram, frequency for the bigram words and top five bigram words from them and also extracting sentences in which top five words are and concatenating them.
 #### Input
 [[]]
@@ -67,7 +67,7 @@ And concatenate the sentences with high frequency words
 [[]]
 ### Code Snippet for Task3
 
-### Task4
+## Task4
 ### KNN with accuracy score and variation between K values for 1 and 50.
 #### Input
 [[https://github.com/sravanikonujula/Python/blob/master/Lab-3/Documentation/KNNcode.PNG]]
