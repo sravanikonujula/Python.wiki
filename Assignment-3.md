@@ -24,17 +24,24 @@ And concatenate the sentences with high frequency words
 ## Output Screens
 ### Task1
 ### LDA
-####Input
-[[]]
-#### Output
+#### Input
 [[]]
 #### Output
 ### LR
-
+#### Input
+[[]]
+#### Output
+[[]]
 ### Code Snippet for Task1
+### Report
+
+
 ### Task2
 #### Input
+[[]]
 #### Output
+[[]]
+### Report
 ### Code Snippet for Task2
 
 ### Task3
@@ -51,9 +58,20 @@ And concatenate the sentences with high frequency words
 #### Output
 [[]]
 ### Code Snippet for Task3
+
 ### Task4
 #### Input
 [[]]
-#### Output
+#### Output for K=1
+[[]]
+#### Output for K=50
 [[]]
 ### Code Snippet for Task4
+### Report
+
+
+### Deployment:
+Code is written in python and we used pycharm to run this and printed result in the python console.
+
+### Limitations:
+No limitations for code snippets.
